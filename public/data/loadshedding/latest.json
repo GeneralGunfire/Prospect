@@ -6,8 +6,8 @@
   "statusNote": "Eskom status page is currently unreachable. Load shedding has been suspended since 26 March 2024. Check loadshedding.eskom.co.za for live status.",
   "source": "loadshedding.eskom.co.za",
   "forecast": [],
-  "updatedAt": "2026-12-07T04:01:39.820623+00:00",
-  "scrapedAt": "2026-12-07T04:01:39.820623+00:00",
+  "updatedAt": "2026-12-07T15:52:54.271543+00:00",
+  "scrapedAt": "2026-12-07T15:52:54.271543+00:00",
   "alerts": [
     {
       "id": "seed-e1",
@@ -18,8 +18,8 @@
       "description": "A transformer fault at the Dobsonville substation is causing unplanned outages across parts of Soweto. Eskom crews are on site.",
       "type": "transformer_fault",
       "urgency": "high",
-      "startDate": "2026-12-06T20:01:39.819676+00:00",
-      "estimatedRestoration": "2026-12-07T10:01:39.819676+00:00",
+      "startDate": "2026-12-07T07:52:54.270627+00:00",
+      "estimatedRestoration": "2026-12-07T21:52:54.270627+00:00",
       "status": "active",
       "sourceUrl": "https://www.eskom.co.za"
     },
@@ -32,8 +32,8 @@
       "description": "High demand causing overload at the Mitchells Plain substation. Rotating supply interruptions in affected areas until load normalises.",
       "type": "substation_overload",
       "urgency": "medium",
-      "startDate": "2026-12-07T02:01:39.819676+00:00",
-      "estimatedRestoration": "2026-12-07T14:01:39.819676+00:00",
+      "startDate": "2026-12-07T13:52:54.270627+00:00",
+      "estimatedRestoration": "2026-12-08T01:52:54.270627+00:00",
       "status": "active",
       "sourceUrl": "https://www.eskom.co.za"
     },
@@ -46,8 +46,8 @@
       "description": "Underground cable fault detected on the Pinetown feeder line. Affected customers are without supply while repairs are carried out.",
       "type": "cable_fault",
       "urgency": "high",
-      "startDate": "2026-12-06T23:01:39.819676+00:00",
-      "estimatedRestoration": "2026-12-07T12:01:39.819676+00:00",
+      "startDate": "2026-12-07T10:52:54.270627+00:00",
+      "estimatedRestoration": "2026-12-07T23:52:54.270627+00:00",
       "status": "active",
       "sourceUrl": "https://www.eskom.co.za"
     },
@@ -60,8 +60,8 @@
       "description": "Scheduled maintenance on the 132kV line supplying Gqeberha Central. Supply will be interrupted during the maintenance window.",
       "type": "planned_maintenance",
       "urgency": "low",
-      "startDate": "2026-12-08T04:01:39.819676+00:00",
-      "estimatedRestoration": "2026-12-08T12:01:39.819676+00:00",
+      "startDate": "2026-12-08T15:52:54.270627+00:00",
+      "estimatedRestoration": "2026-12-08T23:52:54.270627+00:00",
       "status": "upcoming",
       "sourceUrl": "https://www.eskom.co.za"
     }
